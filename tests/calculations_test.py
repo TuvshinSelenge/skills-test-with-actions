@@ -72,7 +72,7 @@ def test_get_nth_fibonacci_negative():
 
 def test_get_nth_fibonacci_ten():
     """Test with n=10."""
-    # Arrange
+    # Arrange correct
     n = 10
 
     # Act
